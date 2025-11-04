@@ -1,0 +1,8 @@
+.landing-image {
+  max-width: 1300px; /* You can change this number to make it bigger or smaller */
+  width: 1000%;      /* This makes the image responsive so it fits on small screens */
+  height: auto;     /* This maintains the aspect ratio so the image doesn't stretch */
+  border-radius: 10px;
+  margin-bottom: 100vhrem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
